@@ -1,257 +1,1783 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Samra Khaksar — Strategic Studies Researcher and Policy Writer.">
-<meta name="author" content="Samra Khaksar">
-<meta name="theme-color" content="#30090d">
-<title>Samra Khaksar | Strategic Studies Researcher</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-:root{--wine:#30090d;--wine2:#4b1117;--wine3:#210609;--rose:#d9a5a2;--cream:#f8f5f2;--ink:#201719;--muted:#c8b8b7;--line:rgba(255,255,255,.15);--max:1200px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{font-family:"DM Sans",sans-serif;background:var(--wine3);color:#fff;line-height:1.65;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-button,input,textarea{font:inherit}
-.container{width:min(calc(100% - 44px),var(--max));margin:auto}
-header{position:fixed;z-index:100;top:12px;left:0;width:100%;pointer-events:none}
-.navbar{min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:7px 10px 7px 20px;border:1px solid rgba(255,255,255,.35);border-radius:40px;background:rgba(65,24,26,.78);backdrop-filter:blur(18px);box-shadow:0 12px 40px #0003;pointer-events:auto}
-.logo{font-weight:900;letter-spacing:-.5px;white-space:nowrap}.logo span{color:#e2aaa6}
-.nav-links{display:flex;align-items:center;gap:3px}
-.nav-links a{font-size:12px;color:#eadfdd;padding:9px 12px;border-radius:24px;white-space:nowrap;transition:.2s}
-.nav-links a:hover,.nav-links a.active{background:#ffffff25;color:white}
-.nav-actions{display:flex;align-items:center;gap:8px}
-.cv-link,.talk-link{font-size:12px;font-weight:700;padding:9px 16px;border-radius:24px;white-space:nowrap}
-.cv-link{border:1px solid #ffffff55;color:white}.talk-link{background:var(--cream);color:#2a1112}
-.menu-toggle{display:none;color:white;background:transparent;border:1px solid var(--line);border-radius:12px;padding:8px 11px}
-.hero{min-height:800px;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;padding:140px 0 90px;background:radial-gradient(ellipse at 50% 48%,#8b262a88,transparent 54%),linear-gradient(110deg,#180708,#3b0d10 50%,#1d0809)}
-.hero:before{content:"";position:absolute;inset:0;z-index:-2;opacity:.2;background-image:linear-gradient(#ffffff0c 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:54px 54px}
-.hero-glow{position:absolute;z-index:-1;width:600px;height:600px;border-radius:50%;background:#a52c3033;filter:blur(75px);left:52%;top:48%;transform:translate(-50%,-50%)}
-.name-wall{position:absolute;z-index:-1;inset:-10%;overflow:hidden;pointer-events:none;display:flex;flex-direction:column;justify-content:center;gap:6px;opacity:.13;transform:rotate(-8deg) scale(1.12)}
-.name-track{display:flex;width:max-content;white-space:nowrap;font-family:"Manrope",sans-serif;font-size:clamp(64px,8.5vw,126px);font-weight:900;line-height:1.08;letter-spacing:.09em;color:transparent;-webkit-text-stroke:1px #ffe6e099;animation:drift 36s linear infinite}
-.name-track:nth-child(even){animation-direction:reverse}
-.name-track span{padding-right:.7em}
-@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-35%)}}
-.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px}
-.hero-copy{max-width:650px}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#e6c7c3;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800;margin-bottom:23px}
-.eyebrow:before{content:"";width:26px;height:1px;background:#c58c88}
-.hero h1{font:900 clamp(48px,6.5vw,88px)/.98 "Manrope",sans-serif;letter-spacing:-.075em;text-transform:uppercase;margin-bottom:24px}
-.hero h1 span{display:block;color:#e8c9c4}
-.hero-copy>p{max-width:590px;color:#e0cdca;font-size:16px;line-height:1.85}
-.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:28px;border:1px solid #ffffff55;font-size:13px;font-weight:800;transition:.2s}
-.btn:hover{transform:translateY(-3px)}
-.btn-light{background:var(--cream);color:#2a1012;border-color:var(--cream)}
-.btn-outline{background:#ffffff0c;color:white}
-.hero-photo-wrap{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:550px}
-.hero-photo{position:relative;z-index:2;width:min(100%,440px);height:560px;object-fit:cover;object-position:center top;border-radius:230px 230px 24px 24px;border:1px solid #ffffff35;box-shadow:0 30px 90px #0006;mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%)}
-.photo-frame{position:absolute;width:min(100%,440px);height:540px;top:20px;border:1px solid #e7b9b355;border-radius:230px 230px 24px 24px;transform:rotate(4deg)}
-.hero-foot{position:absolute;bottom:28px;left:max(22px,calc((100% - var(--max))/2));font-size:12px;color:#d7c2bf}
-.hero-foot strong{display:block;color:#fff;font-size:15px;margin-bottom:4px}
-.hero-location{position:absolute;right:max(22px,calc((100% - var(--max))/2));bottom:32px;font-size:11px;letter-spacing:2px;color:#d7c2bf}
-section:not(.hero){padding:100px 0}
-.light{background:var(--cream);color:var(--ink)}
-.dark{background:#21090b;color:#fff;border-top:1px solid #ffffff0e}
-.section-kicker{display:flex;align-items:center;gap:12px;color:#a4484b;text-transform:uppercase;font-size:11px;font-weight:900;letter-spacing:3px;margin-bottom:18px}
-.section-kicker:before{content:"";width:28px;height:1px;background:currentColor}
-.dark .section-kicker{color:#d58e89}
-.section-heading{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:42px}
-.section-heading h2{font:800 clamp(34px,4.8vw,60px)/1.05 "Manrope",sans-serif;letter-spacing:-.06em;max-width:720px}
-.section-heading p{max-width:360px;color:#76686a;font-size:14px}
-.dark .section-heading p{color:#c3acab}
-.about-copy{max-width:940px;color:#58484a;font-size:clamp(17px,1.9vw,21px);line-height:1.9}
-.about-copy strong{color:#381316}
-.about-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
-.about-tags span{border:1px solid #310b0e30;border-radius:30px;padding:7px 13px;color:#634d4e;font-size:12px}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
-.service-card{min-height:100px;border:1px solid #ffffff20;border-radius:16px;padding:22px;display:flex;align-items:end;justify-content:space-between;background:linear-gradient(145deg,#ffffff10,#ffffff03);transition:.22s}
-.service-card:hover{transform:translateY(-4px);border-color:#e7afa988}
-.service-card span{font:700 16px "Manrope",sans-serif}.service-card i{font-style:normal;color:#d99b96;font-size:20px}
-.pub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
-.pub-card{display:grid;grid-template-columns:42px 1fr auto;gap:15px;align-items:center;padding:20px;border:1px solid #ffffff1e;border-radius:16px;background:#ffffff08;transition:.2s}
-.pub-card:hover{background:#ffffff12;transform:translateY(-3px)}
-.pub-number{font:800 13px "Manrope",sans-serif;color:#d99b96}
-.pub-card h3{font:700 15px/1.4 "Manrope",sans-serif;margin-bottom:6px}
-.pub-card p{font-size:12px;color:#c3acab}
-.pub-card a{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:#fff;color:#241012;font-size:18px}
-.pub-more-wrap{text-align:center;margin-top:28px}
-.pub-more{border:1px solid #ffffff70;background:var(--cream);color:#291113;border-radius:28px;padding:12px 20px;font-size:13px;font-weight:800;cursor:pointer}
-#morePublications{display:none;margin-top:13px}
-#morePublications.open{display:grid}
-.testimonials{display:grid;grid-template-columns:1fr 1fr;gap:17px}
-.testimonial{background:#fff;border:1px solid #310b0e18;border-radius:18px;padding:28px;box-shadow:0 15px 45px #2a10120a}
-.stars{color:#a43a3d;letter-spacing:4px;margin-bottom:15px}
-.testimonial p{font-size:14px;line-height:1.85;color:#5f5152;margin-bottom:20px}
-.testimonial strong{display:block;color:#2b1719;font-size:14px}
-.contact-section{background:#faf9f8;color:#171415;padding:90px 0 45px!important}
-.contact-title{text-align:center;font:800 clamp(34px,5vw,58px)/1.06 "Manrope",sans-serif;letter-spacing:-.065em;margin:0 auto 55px;max-width:1000px}
-.contact-title span{display:block;color:#999}
-.contact-form{max-width:1000px;margin:auto}
-.form-top{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.field{display:flex;flex-direction:column;gap:8px}
-.field label{font-size:11px;font-weight:700;color:#282326}
-.field input,.field textarea{border:0;border-bottom:1px solid #cfcaca;background:transparent;padding:12px 0;outline:none;color:#211719;border-radius:0}
-.field input:focus,.field textarea:focus{border-bottom-color:#771f27}
-.message-field{margin-top:38px}
-.field textarea{height:115px;resize:vertical}
-.service-select{margin-top:28px}
-.service-select>p{font-size:11px;font-weight:800;margin-bottom:12px}
-.service-options{display:flex;flex-wrap:wrap;gap:8px}
-.service-chip{position:relative}
-.service-chip input{position:absolute;opacity:0;pointer-events:none}
-.service-chip label{display:inline-flex;align-items:center;border:1px solid #d6d1d0;border-radius:30px;padding:5px 13px;font-size:11px;color:#292426;cursor:pointer;transition:.2s}
-.service-chip input:checked+label{background:#351014;color:white;border-color:#351014}
-.form-bottom{display:flex;align-items:center;gap:17px;margin-top:30px;flex-wrap:wrap}
-.send-btn{border:0;border-radius:8px;background:#302a2b;color:white;padding:12px 20px;font-size:12px;font-weight:800;cursor:pointer}
-.form-note{font-size:11px;color:#888}
-.contact-footer{max-width:1000px;margin:45px auto 0;padding-top:24px;border-top:1px solid #ddd;display:flex;align-items:center;gap:25px;flex-wrap:wrap;font-size:13px}
-.contact-footer a{display:inline-flex;align-items:center;gap:8px;color:#252122}
-.whatsapp{color:#176b42!important}
-footer{background:#160607;color:#b9a5a3;padding:22px 0;font-size:12px}
-.footer-inner{display:flex;justify-content:space-between;gap:20px}
-@media(max-width:900px){.nav-links{display:none;position:absolute;top:68px;left:22px;right:22px;padding:12px;flex-direction:column;align-items:stretch;border:1px solid var(--line);border-radius:18px;background:#280a0cf7}.nav-links.open{display:flex}.nav-links a{text-align:center;padding:12px}.menu-toggle{display:block}.talk-link{display:none}.hero-inner{grid-template-columns:1fr  .8fr;gap:25px}.hero-photo{height:470px}.hero-photo-wrap{min-height:470px}.photo-frame{height:450px}.section-heading{display:block}.section-heading p{margin-top:15px}}
-@media(max-width:650px){.container{width:min(calc(100% - 30px),var(--max))}.navbar{padding-left:15px}.cv-link{padding:8px 11px}.hero{min-height:auto;padding:125px 0 105px}.hero-inner{grid-template-columns:1fr;gap:25px}.hero-copy{text-align:center}.eyebrow{justify-content:center}.hero-copy>p{margin:auto}.hero-buttons{justify-content:center}.hero-photo-wrap{min-height:430px}.hero-photo{height:440px;width:min(90%,350px)}.photo-frame{height:420px;width:min(90%,350px)}.hero-foot{bottom:18px}.hero-location{bottom:20px}section:not(.hero){padding:75px 0}.services-grid,.pub-grid,.testimonials{grid-template-columns:1fr}.form-top{grid-template-columns:1fr;gap:22px}.contact-title{margin-bottom:40px}.contact-section{padding-top:70px!important}.contact-footer{margin-top:32px}.footer-inner{flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Samra Khaksar — Strategic Studies Researcher and Policy Writer.">
+    <meta name="author" content="Samra Khaksar">
+    <meta name="theme-color" content="#30090d">
+
+    <title>Samra Khaksar | Strategic Studies Researcher</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --wine: #30090d;
+            --wine2: #4b1117;
+            --wine3: #210609;
+            --rose: #d9a5a2;
+            --cream: #f8f5f2;
+            --ink: #201719;
+            --muted: #c8b8b7;
+            --line: rgba(255, 255, 255, .15);
+            --max: 1200px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            background: var(--wine3);
+            color: #fff;
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        textarea {
+            font: inherit;
+        }
+
+        .container {
+            width: min(calc(100% - 44px), var(--max));
+            margin: auto;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            position: fixed;
+            z-index: 100;
+            top: 12px;
+            left: 0;
+            width: 100%;
+            pointer-events: none;
+        }
+
+        .navbar {
+            min-height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 7px 10px 7px 20px;
+            border: 1px solid rgba(255, 255, 255, .35);
+            border-radius: 40px;
+            background: rgba(65, 24, 26, .78);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 12px 40px #0003;
+            pointer-events: auto;
+        }
+
+        .logo {
+            font-weight: 900;
+            letter-spacing: -.5px;
+            white-space: nowrap;
+        }
+
+        .logo span {
+            color: #e2aaa6;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+        }
+
+        .nav-links a {
+            font-size: 12px;
+            color: #eadfdd;
+            padding: 9px 12px;
+            border-radius: 24px;
+            white-space: nowrap;
+            transition: .2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background: #ffffff25;
+            color: white;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .cv-link,
+        .talk-link {
+            font-size: 12px;
+            font-weight: 700;
+            padding: 9px 16px;
+            border-radius: 24px;
+            white-space: nowrap;
+        }
+
+        .cv-link {
+            border: 1px solid #ffffff55;
+            color: white;
+        }
+
+        .talk-link {
+            background: var(--cream);
+            color: #2a1112;
+        }
+
+        .menu-toggle {
+            display: none;
+            color: white;
+            background: transparent;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 8px 11px;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 800px;
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding: 140px 0 90px;
+            background:
+                radial-gradient(ellipse at 50% 48%, #8b262a88, transparent 54%),
+                linear-gradient(110deg, #180708, #3b0d10 50%, #1d0809);
+        }
+
+        .hero:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            opacity: .2;
+            background-image:
+                linear-gradient(#ffffff0c 1px, transparent 1px),
+                linear-gradient(90deg, #ffffff0a 1px, transparent 1px);
+            background-size: 54px 54px;
+        }
+
+        .hero-glow {
+            position: absolute;
+            z-index: -1;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: #a52c3033;
+            filter: blur(75px);
+            left: 52%;
+            top: 48%;
+            transform: translate(-50%, -50%);
+        }
+
+        .name-wall {
+            position: absolute;
+            z-index: -1;
+            inset: -10%;
+            overflow: hidden;
+            pointer-events: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 6px;
+            opacity: .13;
+            transform: rotate(-8deg) scale(1.12);
+        }
+
+        .name-track {
+            display: flex;
+            width: max-content;
+            white-space: nowrap;
+            font-family: "Manrope", sans-serif;
+            font-size: clamp(64px, 8.5vw, 126px);
+            font-weight: 900;
+            line-height: 1.08;
+            letter-spacing: .09em;
+            color: transparent;
+            -webkit-text-stroke: 1px #ffe6e099;
+            animation: drift 36s linear infinite;
+        }
+
+        .name-track:nth-child(even) {
+            animation-direction: reverse;
+        }
+
+        .name-track span {
+            padding-right: .7em;
+        }
+
+        @keyframes drift {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-35%);
+            }
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .hero-copy {
+            max-width: 650px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #e6c7c3;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 11px;
+            font-weight: 800;
+            margin-bottom: 23px;
+        }
+
+        .eyebrow:before {
+            content: "";
+            width: 26px;
+            height: 1px;
+            background: #c58c88;
+        }
+
+        .hero h1 {
+            font: 900 clamp(48px, 6.5vw, 88px)/.98 "Manrope", sans-serif;
+            letter-spacing: -.075em;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 span {
+            display: block;
+            color: #e8c9c4;
+        }
+
+        .hero-copy > p {
+            max-width: 590px;
+            color: #e0cdca;
+            font-size: 16px;
+            line-height: 1.85;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 12px 20px;
+            border-radius: 28px;
+            border: 1px solid #ffffff55;
+            font-size: 13px;
+            font-weight: 800;
+            transition: .2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn-light {
+            background: var(--cream);
+            color: #2a1012;
+            border-color: var(--cream);
+        }
+
+        .btn-outline {
+            background: #ffffff0c;
+            color: white;
+        }
+
+        .hero-photo-wrap {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            min-height: 550px;
+        }
+
+        .hero-photo {
+            position: relative;
+            z-index: 2;
+            width: min(100%, 440px);
+            height: 560px;
+            object-fit: cover;
+            object-position: center top;
+            border-radius: 230px 230px 24px 24px;
+            border: 1px solid #ffffff35;
+            box-shadow: 0 30px 90px #0006;
+            mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 100%);
+        }
+
+        .photo-frame {
+            position: absolute;
+            width: min(100%, 440px);
+            height: 540px;
+            top: 20px;
+            border: 1px solid #e7b9b355;
+            border-radius: 230px 230px 24px 24px;
+            transform: rotate(4deg);
+        }
+
+        .hero-foot {
+            position: absolute;
+            bottom: 28px;
+            left: max(22px, calc((100% - var(--max)) / 2));
+            font-size: 12px;
+            color: #d7c2bf;
+        }
+
+        .hero-foot strong {
+            display: block;
+            color: #fff;
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .hero-location {
+            position: absolute;
+            right: max(22px, calc((100% - var(--max)) / 2));
+            bottom: 32px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            color: #d7c2bf;
+        }
+
+        /* GENERAL SECTIONS */
+
+        section:not(.hero) {
+            padding: 100px 0;
+        }
+
+        .light {
+            background: var(--cream);
+            color: var(--ink);
+        }
+
+        .dark {
+            background: #21090b;
+            color: #fff;
+            border-top: 1px solid #ffffff0e;
+        }
+
+        .section-kicker {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #a4484b;
+            text-transform: uppercase;
+            font-size: 11px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+
+        .section-kicker:before {
+            content: "";
+            width: 28px;
+            height: 1px;
+            background: currentColor;
+        }
+
+        .dark .section-kicker {
+            color: #d58e89;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 35px;
+            margin-bottom: 42px;
+        }
+
+        .section-heading h2 {
+            font: 800 clamp(34px, 4.8vw, 60px)/1.05 "Manrope", sans-serif;
+            letter-spacing: -.06em;
+            max-width: 720px;
+        }
+
+        .section-heading p {
+            max-width: 360px;
+            color: #76686a;
+            font-size: 14px;
+        }
+
+        .dark .section-heading p {
+            color: #c3acab;
+        }
+
+        /* ABOUT */
+
+        .about-copy {
+            max-width: 940px;
+            color: #58484a;
+            font-size: clamp(17px, 1.9vw, 21px);
+            line-height: 1.9;
+        }
+
+        .about-copy strong {
+            color: #381316;
+        }
+
+        .about-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-top: 25px;
+        }
+
+        .about-tags span {
+            border: 1px solid #310b0e30;
+            border-radius: 30px;
+            padding: 7px 13px;
+            color: #634d4e;
+            font-size: 12px;
+        }
+
+        /* SERVICES */
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 13px;
+        }
+
+        .service-card {
+            min-height: 100px;
+            border: 1px solid #ffffff20;
+            border-radius: 16px;
+            padding: 22px;
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            background: linear-gradient(145deg, #ffffff10, #ffffff03);
+            transition: .22s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            border-color: #e7afa988;
+        }
+
+        .service-card span {
+            font: 700 16px "Manrope", sans-serif;
+        }
+
+        .service-card i {
+            font-style: normal;
+            color: #d99b96;
+            font-size: 20px;
+        }
+
+        /* PUBLICATIONS */
+
+        .pub-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 13px;
+        }
+
+        .pub-card {
+            display: grid;
+            grid-template-columns: 42px 1fr auto;
+            gap: 15px;
+            align-items: center;
+            padding: 20px;
+            border: 1px solid #ffffff1e;
+            border-radius: 16px;
+            background: #ffffff08;
+            transition: .2s;
+        }
+
+        .pub-card:hover {
+            background: #ffffff12;
+            transform: translateY(-3px);
+        }
+
+        .pub-number {
+            font: 800 13px "Manrope", sans-serif;
+            color: #d99b96;
+        }
+
+        .pub-card h3 {
+            font: 700 15px/1.4 "Manrope", sans-serif;
+            margin-bottom: 6px;
+        }
+
+        .pub-card p {
+            font-size: 12px;
+            color: #c3acab;
+        }
+
+        .pub-card a {
+            display: grid;
+            place-items: center;
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            background: #fff;
+            color: #241012;
+            font-size: 18px;
+        }
+
+        .pub-more-wrap {
+            text-align: center;
+            margin-top: 28px;
+        }
+
+        .pub-more {
+            border: 1px solid #ffffff70;
+            background: var(--cream);
+            color: #291113;
+            border-radius: 28px;
+            padding: 12px 20px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        #morePublications {
+            display: none;
+            margin-top: 13px;
+        }
+
+        #morePublications.open {
+            display: grid;
+        }
+
+        /* TESTIMONIALS */
+
+        .testimonials {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 17px;
+        }
+
+        .testimonial {
+            background: #fff;
+            border: 1px solid #310b0e18;
+            border-radius: 18px;
+            padding: 28px;
+            box-shadow: 0 15px 45px #2a10120a;
+        }
+
+        .stars {
+            color: #a43a3d;
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+        }
+
+        .testimonial p {
+            font-size: 14px;
+            line-height: 1.85;
+            color: #5f5152;
+            margin-bottom: 20px;
+        }
+
+        .testimonial strong {
+            display: block;
+            color: #2b1719;
+            font-size: 14px;
+        }
+
+        /* CONTACT */
+
+        .contact-section {
+            background: #faf9f8;
+            color: #171415;
+            padding: 90px 0 45px !important;
+        }
+
+        .contact-title {
+            text-align: center;
+            font: 800 clamp(34px, 5vw, 58px)/1.06 "Manrope", sans-serif;
+            letter-spacing: -.065em;
+            margin: 0 auto 55px;
+            max-width: 1000px;
+        }
+
+        .contact-title span {
+            display: block;
+            color: #999;
+        }
+
+        .contact-form {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .form-top {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .field label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #282326;
+        }
+
+        .field input,
+        .field textarea {
+            border: 0;
+            border-bottom: 1px solid #cfcaca;
+            background: transparent;
+            padding: 12px 0;
+            outline: none;
+            color: #211719;
+            border-radius: 0;
+        }
+
+        .field input:focus,
+        .field textarea:focus {
+            border-bottom-color: #771f27;
+        }
+
+        .message-field {
+            margin-top: 38px;
+        }
+
+        .field textarea {
+            height: 115px;
+            resize: vertical;
+        }
+
+        .service-select {
+            margin-top: 28px;
+        }
+
+        .service-select > p {
+            font-size: 11px;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .service-options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .service-chip {
+            position: relative;
+        }
+
+        .service-chip input {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .service-chip label {
+            display: inline-flex;
+            align-items: center;
+            border: 1px solid #d6d1d0;
+            border-radius: 30px;
+            padding: 5px 13px;
+            font-size: 11px;
+            color: #292426;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+        .service-chip input:checked + label {
+            background: #351014;
+            color: white;
+            border-color: #351014;
+        }
+
+        .form-bottom {
+            display: flex;
+            align-items: center;
+            gap: 17px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .send-btn {
+            border: 0;
+            border-radius: 8px;
+            background: #302a2b;
+            color: white;
+            padding: 12px 20px;
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+
+        .form-note {
+            font-size: 11px;
+            color: #888;
+        }
+
+        .contact-footer {
+            max-width: 1000px;
+            margin: 45px auto 0;
+            padding-top: 24px;
+            border-top: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            font-size: 13px;
+        }
+
+        .contact-footer a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #252122;
+        }
+
+        .whatsapp {
+            color: #176b42 !important;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #160607;
+            color: #b9a5a3;
+            padding: 22px 0;
+            font-size: 12px;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        /* TABLET RESPONSIVENESS */
+
+        @media (max-width: 900px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 68px;
+                left: 22px;
+                right: 22px;
+                padding: 12px;
+                flex-direction: column;
+                align-items: stretch;
+                border: 1px solid var(--line);
+                border-radius: 18px;
+                background: #280a0cf7;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .nav-links a {
+                text-align: center;
+                padding: 12px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .talk-link {
+                display: none;
+            }
+
+            .hero-inner {
+                grid-template-columns: 1fr .8fr;
+                gap: 25px;
+            }
+
+            .hero-photo {
+                height: 470px;
+            }
+
+            .hero-photo-wrap {
+                min-height: 470px;
+            }
+
+            .photo-frame {
+                height: 450px;
+            }
+
+            .section-heading {
+                display: block;
+            }
+
+            .section-heading p {
+                margin-top: 15px;
+            }
+        }
+
+        /* MOBILE RESPONSIVENESS */
+
+        @media (max-width: 650px) {
+            .container {
+                width: min(calc(100% - 30px), var(--max));
+            }
+
+            .navbar {
+                padding-left: 15px;
+            }
+
+            .cv-link {
+                padding: 8px 11px;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 125px 0 105px;
+            }
+
+            .hero-inner {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .hero-copy {
+                text-align: center;
+            }
+
+            .eyebrow {
+                justify-content: center;
+            }
+
+            .hero-copy > p {
+                margin: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .hero-photo-wrap {
+                min-height: 430px;
+            }
+
+            .hero-photo {
+                height: 440px;
+                width: min(90%, 350px);
+            }
+
+            .photo-frame {
+                height: 420px;
+                width: min(90%, 350px);
+            }
+
+            .hero-foot {
+                bottom: 18px;
+            }
+
+            .hero-location {
+                bottom: 20px;
+            }
+
+            section:not(.hero) {
+                padding: 75px 0;
+            }
+
+            .services-grid,
+            .pub-grid,
+            .testimonials {
+                grid-template-columns: 1fr;
+            }
+
+            .form-top {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+
+            .contact-title {
+                margin-bottom: 40px;
+            }
+
+            .contact-section {
+                padding-top: 70px !important;
+            }
+
+            .contact-footer {
+                margin-top: 32px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+            }
+        }
+
+        /* REDUCED MOTION ACCESSIBILITY */
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *:before,
+            *:after {
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
 </head>
+
 <body>
-<header><div class="container"><nav class="navbar" aria-label="Main navigation">
-<a class="logo" href="#home">SAMRA<span>.</span></a>
-<div class="nav-links" id="navLinks">
-<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#publications">Publications</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
-</div>
-<div class="nav-actions"><a class="cv-link" href="Curriculum%20Vitae.pdf" target="_blank" rel="noopener">View CV ↗</a><a class="talk-link" href="#contact">Let's Talk ↗</a><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
-</nav></div></header>
 
-<main>
-<section class="hero" id="home">
-<div class="hero-glow"></div>
-<div class="name-wall" aria-hidden="true">
-<div class="name-track"><span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span><span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span></div>
-<div class="name-track"><span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span><span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span></div>
-<div class="name-track"><span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span><span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span></div>
-<div class="name-track"><span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span><span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span></div>
-</div>
-<div class="container hero-inner">
-<div class="hero-copy">
-<div class="eyebrow">Strategic Studies · Policy Research</div>
-<h1>Samra <span>Khaksar</span></h1>
-<p>Strategic Studies Researcher and Policy Writer working on nuclear deterrence, strategic stability, South Asian security, geopolitics, foreign and defence policy, and emerging security challenges.</p>
-<div class="hero-buttons"><a class="btn btn-light" href="#publications">View Publications ↗</a><a class="btn btn-outline" href="Curriculum%20Vitae.pdf" target="_blank" rel="noopener">View CV ↗</a><a class="btn btn-outline" href="#contact">Get in Touch</a></div>
-</div>
-<div class="hero-photo-wrap">
-<div class="photo-frame"></div>
-<img class="hero-photo" src="samra.jpg" alt="Samra Khaksar" onerror="this.style.display='none';this.parentElement.classList.add('photo-missing')">
-</div>
-</div>
-<div class="hero-foot"><strong>Welcome to my portfolio</strong>Research, policy analysis and published writing.</div>
-<div class="hero-location">ISLAMABAD · PAKISTAN</div>
-</section>
+    <!-- HEADER / NAVIGATION -->
 
-<section class="light" id="about"><div class="container">
-<div class="section-heading"><div><div class="section-kicker">About</div><h2>Research with strategic purpose.</h2></div><p>A research-driven profile focused on strategic studies, policy analysis, geopolitics and contemporary security.</p></div>
-<div class="about-copy">Strategic Studies researcher with experience at <strong>ISSI and KIIR</strong>, specializing in South Asian security, narrative warfare and geopolitics. Published policy writer with contributions to national and international platforms. Demonstrated expertise in policy analysis, research writing and international advocacy through engagements such as UNHRC participation.</div>
-<div class="about-tags"><span>Strategic Studies</span><span>South Asian Security</span><span>Geopolitics</span><span>Policy Writing</span><span>Nuclear Deterrence</span><span>Foreign &amp; Defence Policy</span></div>
-</div></section>
+    <header>
+        <div class="container">
+            <nav class="navbar" aria-label="Main navigation">
 
-<section class="dark" id="services"><div class="container">
-<div class="section-heading"><div><div class="section-kicker">Services</div><h2>Research, writing and communication.</h2></div><p>Professional services spanning research, writing, communication and administrative support.</p></div>
-<div class="services-grid" id="servicesGrid"></div>
-</div></section>
+                <a class="logo" href="#home">
+                    SAMRA<span>.</span>
+                </a>
 
-<section class="dark" id="publications"><div class="container">
-<div class="section-heading"><div><div class="section-kicker">Publications</div><h2>Selected writing and policy analysis.</h2></div><p>Featured articles published across national and international platforms, with links to the original publications.</p></div>
-<div class="pub-grid" id="featuredPublications"></div>
-<div class="pub-grid" id="morePublications"></div>
-<div class="pub-more-wrap"><button class="pub-more" id="pubToggle" type="button">View More Publications ↓</button></div>
-</div></section>
+                <div class="nav-links" id="navLinks">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#publications">Publications</a>
+                    <a href="#testimonials">Testimonials</a>
+                    <a href="#contact">Contact</a>
+                </div>
 
-<section class="light" id="testimonials"><div class="container">
-<div class="section-heading"><div><div class="section-kicker">Testimonials</div><h2>What people say.</h2></div><p>Feedback from academic and professional collaborators.</p></div>
-<div class="testimonials">
-<article class="testimonial"><div class="stars">★★★★★</div><p>“I have had the pleasure of knowing Samra Khaksar and can confidently say she is a thoughtful and dedicated researcher. She has a strong understanding of geopolitics and South Asian security, which is reflected in her clear, well-structured writing and insightful analysis. Samra approaches her work with professionalism and sincerity, consistently delivering high-quality results. I would highly recommend her to any organisation seeking a capable and reliable professional.”</p><strong>Muhammad Nouman</strong></article>
-<article class="testimonial"><div class="stars">★★★★★</div><p>“I have had the opportunity to work with Samra Khaksar and have consistently been impressed by her analytical depth and clarity of thought. As a Strategic Studies student and emerging policy researcher, she demonstrates a strong ability to critically engage with complex geopolitical issues, particularly relating to South Asia and the Kashmir dispute. Her writing reflects not only academic rigor but also a nuanced understanding of policy dynamics, making her work both insightful and relevant. Samra is highly dedicated, articulate, and proactive in academic and professional settings, and she brings a thoughtful perspective to every discussion she is part of. I am confident that she will continue to make meaningful contributions in the field of Social Sciences.”</p><strong>Shehroz Hussain</strong></article>
-</div>
-</div></section>
+                <div class="nav-actions">
+                    <a class="cv-link" href="Curriculum%20Vitae.pdf" target="_blank" rel="noopener">
+                        View CV ↗
+                    </a>
 
-<section class="contact-section" id="contact">
-<div class="container">
-<h2 class="contact-title"><span>Get in Touch to Start a Collaboration</span>After Exploring My Work and Expertise</h2>
-<form class="contact-form" id="contactForm">
-<div class="form-top">
-<div class="field"><label for="name">Name: <b>*</b></label><input id="name" name="name" autocomplete="name" required></div>
-<div class="field"><label for="email">Email: <b>*</b></label><input id="email" name="email" type="email" autocomplete="email" required></div>
-<div class="field"><label for="subject">Subject: <b>*</b></label><input id="subject" name="subject" required></div>
-</div>
-<div class="field message-field"><label for="message">Your Message: <b>*</b></label><textarea id="message" name="message" required></textarea></div>
-<div class="service-select"><p>What do you need?</p><div class="service-options" id="serviceOptions"></div></div>
-<div class="form-bottom"><button class="send-btn" type="submit">Send Message →</button><span class="form-note">* Your message will be prepared in your email application.</span></div>
-</form>
-<div class="contact-footer">
-<a href="tel:+923408996152">☎ &nbsp;+92 340 8996152</a>
-<a class="whatsapp" href="https://wa.me/923408996152" target="_blank" rel="noopener">◉ &nbsp;WhatsApp</a>
-<a href="mailto:samrakhaksar14@gmail.com">✉ &nbsp;samrakhaksar14@gmail.com</a>
-</div>
-</div>
-</section>
-</main>
-<footer><div class="container footer-inner"><span>© <span id="year"></span> Samra Khaksar. All rights reserved.</span><span>Strategic Studies Researcher · Policy Writer</span></div></footer>
+                    <a class="talk-link" href="#contact">
+                        Let's Talk ↗
+                    </a>
 
-<script>
-const publications = [{"title": "Impact of Indian Hybrid Warfare on Human Security in Pakistan", "outlet": "Shafaqna India · Jun 10, 2026", "url": "https://india.shafaqna.com/EN/impact-of-indian-hybrid-warfare-on-human-security-in-pakistan/"}, {"title": "Impact of Indian Hybrid Warfare on Human Security in Pakistan", "outlet": "Pakistan Today · Jun 9, 2026", "url": "https://www.pakistantoday.com.pk/2026/06/09/impact-of-indian-hybrid-warfare-on-human-security-in-pakistan"}, {"title": "The Geography of Escalation", "outlet": "Pakistan Today · May 26, 2026", "url": "https://www.pakistantoday.com.pk/2026/05/26/the-geography-of-escalation"}, {"title": "From Escalation Ladders to Escalation Wormholes in Nuclear Deterrence", "outlet": "Centre for Strategic and Contemporary Research · May 19, 2026", "url": "https://cscr.pk/explore/themes/defense-security/from-escalation-ladders-to-escalation-wormholes-in-nuclear-deterrence/"}, {"title": "Operation Bunyan-un-Marsoos: Strategic Signalling and Pakistan's Calculated Response After Pahalgam", "outlet": "Kashmir Media Service · May 3, 2026", "url": "https://kmsnews.org/kms/2026/05/03/operation-bunyan-un-marsoos-strategic-signalling-and-pakistans-calculated-response-after-pahalgam.html"}, {"title": "Mediating the Unmediable: Pakistan's High-Stakes Diplomacy in the US-Iran Shadow War", "outlet": "Medium · Apr 22, 2026", "url": "https://medium.com/@samrakhaksar14/mediating-the-unmediable-pakistans-high-stakes-diplomacy-in-the-us-iran-shadow-war-0d0ad8af4f71"}, {"title": "Between Law and Reality: Why Women Remain Unsafe in Pakistan", "outlet": "Daily The Destination · Apr 21, 2026", "url": "https://dailythedestination.com/flipbook/20-04-2026-isb/"}, {"title": "Critical Minerals in Pakistan: Resource Potential, Strategic Significance, and Policy Challenges", "outlet": "The National Frontier · Apr 3, 2026", "url": "https://thenationalfrontier.com/featured/critical-minerals-in-pakistan-resource-potential-strategic-significance-and-policy-challenges/"}, {"title": "Pakistan's Iran Gamble: A Litmus Test", "outlet": "The National Frontier · Mar 27, 2026", "url": "https://thenationalfrontier.com/opinion/pakistans-iran-gamble-a-litmus-test/"}, {"title": "Pakistan's Iran Gamble: A Litmus Test", "outlet": "The National Frontier · Mar 27, 2026", "url": "https://thenationalfrontier.com/opinion/pakistans-iran-gamble-a-litmus-test/"}, {"title": "Chokepoint Wars: How the Strait of Hormuz Crisis Is Reshaping Global Energy Security", "outlet": "Modern Diplomacy · Mar 21, 2026", "url": "https://moderndiplomacy.eu/2026/03/21/chokepoint-wars-how-the-strait-of-hormuz-crisis-is-reshaping-global-energy-security/"}, {"title": "When Hormuz Falls Silent: A Global Oil Shock and Vulnerability", "outlet": "The National Frontier · Mar 17, 2026", "url": "https://thenationalfrontier.com/world/when-hormuz-falls-silent-a-global-oil-shock-and-vulnerability/"}, {"title": "The Geography of Escalation: Living in an Age of Permanent Crisis", "outlet": "Islamabad Centre for Education and Peace · Mar 14, 2026", "url": "https://icep.org.pk/read?Id=124"}, {"title": "What Pakistan's Entry into the Board of Peace Really Means?", "outlet": "The National Frontier · Mar 10, 2026", "url": "https://thenationalfrontier.com/national/what-pakistans-entry-into-the-board-of-peace-really-means/"}, {"title": "Operation Ghazab lil Haq: Righteous Fury or Strategic Escalation?", "outlet": "The National Frontier · Mar 1, 2026", "url": "https://thenationalfrontier.com/opinion/operation-ghazab-lil-haq-righteous-fury-or-strategic-escalation/"}, {"title": "Border Without Peace: Is Pakistan's Escalation in Afghanistan the Beginning of a Broader Strategic Crisis?", "outlet": "The National Frontier · Feb 23, 2026", "url": "https://thenationalfrontier.com/world/border-without-peace-is-pakistans-escalation-in-afghanistan-the-beginning-of-a-broader-strategic-crisis/"}, {"title": "Beyond the Blast: What the Quetta Attacks Reveal About Pakistan's Balochistan Policy", "outlet": "Daily The Destination · Feb 1, 2026", "url": "https://dailythedestination.com/beyond-the-blast-what-the-quetta-attacks-reveal-about-pakistans-balochistan-policy/"}, {"title": "Türkiye's Evolving Stance on the Jammu and Kashmir Dispute", "outlet": "Institute of Strategic Studies Islamabad · Jan 30, 2026", "url": "https://issi.org.pk/issue-brief-on-turkiyes-evolving-stance-on-the-jammu-and-kashmir-dispute-from-early-support-to-erdogans-diplomacy/"}, {"title": "Karachi on Fire: How Gul Plaza Exposed a City Without a State", "outlet": "The National Frontier · Jan 20, 2026", "url": "https://thenationalfrontier.com/national/karachi-on-fire-how-gul-plaza-exposed-a-city-without-a-state/"}, {"title": "India's Longing for a Limited War with Pakistan", "outlet": "Pakistan Today · Jan 13, 2026", "url": "https://www.pakistantoday.com.pk/2026/01/13/indias-longing-for-a-limited-war-with-pakistan"}, {"title": "Sovereignty on Trial: The Maduro Case and the Resurgence of Great-Power Politics", "outlet": "The National Frontier · Jan 8, 2026", "url": "https://thenationalfrontier.com/world/sovereignty-on-trial-the-maduro-case-and-the-resurgence-of-great-power-politics/#google_vignette"}, {"title": "Weaponization of “Development”!", "outlet": "Stratheia · Dec 30, 2025", "url": "https://stratheia.com/weaponization-of-development/"}, {"title": "China's Policy towards Jammu and Kashmir", "outlet": "Institute of Strategic Studies Islamabad · Dec 29, 2025", "url": "https://issi.org.pk/issue-brief-on-chinas-policy-towards-jammu-and-kashmir-dispute/"}, {"title": "Why the Kashmir Issue Refuses to Die: A Strategic, Not Emotional, Reality", "outlet": "Asia Free Press · Dec 22, 2025", "url": "https://www.asiafreepress.com/review/analysis/why-the-kashmir-issue-refuses-to-die-a-strategic-not-emotional-reality/"}, {"title": "India's Recent Propaganda and Narrative Warfare in Kashmir: A Case Study of Pahalgam Incident", "outlet": "KIIR Journal · Dec 10, 2025", "url": "https://www.kiir.org.pk/Research-Paper/indias-recent-propaganda-and-narrative-warfare-in-the-kashmir-dispute-a-case-study-of-the-pahalgam-incident-6453"}, {"title": "The Right to Exist: Jammu & Kashmir on Human Rights Day", "outlet": "Daily Country News · Dec 4, 2025", "url": "https://dailycountrynews.com/the-right-to-exist-jammu-kashmir-on-human-rights-day/"}, {"title": "Jammu 1947: The Forgotten Genocide that Redrew Kashmir's Soul", "outlet": "Daily Country News, Daily The Spokesman, Parliament Times & Daily Hamdard News · Nov 2, 2025", "url": "https://kmsnews.org/kms/2025/10/20/october-27-the-day-kashmir-lost-its-freedom.html"}, {"title": "October 27: The Day Kashmir Lost Its Freedom", "outlet": "Kashmir Media Service · Oct 20, 2025", "url": "https://kmsnews.org/kms/2025/10/20/october-27-the-day-kashmir-lost-its-freedom.html"}, {"title": "Kashmir: Where Heroes Are Mourned, Not Honored", "outlet": "Kashmir Institute of International Relations · Sep 9, 2025", "url": "https://www.kiir.org.pk/blogs/kashmir-where-heroes-are-mourned-not-honored-1504"}, {"title": "The Spirit of September: Defending Borders, Upholding Freedom", "outlet": "Kashmir Media Service · Sep 6, 2025", "url": "https://kmsnews.org/kms/2025/09/06/the-spirit-of-september-defending-borders-upholding-freedom.html"}, {"title": "From Mountains to Ruins: The Climate Reckoning in Pakhtunkhwa", "outlet": "Daily Parliament Times · Aug 22, 2025", "url": "https://www.dailyparliamenttimes.com/2025/08/22/from-mountains-to-ruins-the-climate-reckoning-in-pakhtunkhwa-we-are-on-a-highway-to-climate-hell-with-our-foot-still-on-the-accelerator-antonio-guterrescop27/"}, {"title": "Warfare Without Borders: The Unfolding Security Crisis of 2025", "outlet": "Global Strategem Insight · Aug 8, 2025", "url": "https://thegsinsight.com/warfare-without-borders-the-unfolding-security-crisis-of-2025/"}, {"title": "Buried in Silence: The Forgotten Women of Balochistan", "outlet": "Daily Parliament Times · Jul 31, 2025", "url": "https://www.dailyparliamenttimes.com/2025/07/31/buried-in-silence-the-forgotten-women-of-balochistan/"}, {"title": "Bleeding India with a Thousand Cuts: Pakistan's Asymmetric Warfare Doctrine", "outlet": "World News Pakistan · May 29, 2025", "url": "https://wnp.com.pk/bleeding-india-with-a-thousand-cuts-pakistans-asymmetric-warfare-doctrine/"}];
-const services = ["Leadership Development", "Public Speaking", "Writing", "Interview Preparation", "Data Entry", "Typing", "Transcription", "Blogging", "Translation", "Content Strategy"];
+                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                        ☰
+                    </button>
+                </div>
 
-function publicationCard(item,index){
-  const safeTitle = item.title.replace(/</g,"&lt;").replace(/>/g,"&gt;");
-  const safeOutlet = item.outlet.replace(/</g,"&lt;").replace(/>/g,"&gt;");
-  const link = item.url ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer" aria-label="Read ${safeTitle}">↗</a>` : "";
-  return `<article class="pub-card"><div class="pub-number">${String(index+1).padStart(2,"0")}</div><div><h3>${safeTitle}</h3><p>${safeOutlet}</p></div>${link}</article>`;
-}
-document.getElementById("featuredPublications").innerHTML = publications.slice(0,6).map(publicationCard).join("");
-document.getElementById("morePublications").innerHTML = publications.slice(6).map((p,i)=>publicationCard(p,i+6)).join("");
+            </nav>
+        </div>
+    </header>
 
-const pubToggle=document.getElementById("pubToggle");
-pubToggle.addEventListener("click",()=>{
-  const more=document.getElementById("morePublications");
-  const opened=more.classList.toggle("open");
-  pubToggle.textContent=opened?"Show Featured Publications ↑":"View More Publications ↓";
-  if(opened) more.scrollIntoView({behavior:"smooth",block:"nearest"});
-});
+    <main>
 
-document.getElementById("servicesGrid").innerHTML=services.map(s=>`<div class="service-card"><span>${s}</span><i>↗</i></div>`).join("");
-document.getElementById("serviceOptions").innerHTML=services.map((s,i)=>`<span class="service-chip"><input type="checkbox" id="service-${i}" name="services" value="${s}"><label for="service-${i}">${s}</label></span>`).join("");
+        <!-- HERO SECTION -->
 
-const menuToggle=document.getElementById("menuToggle");
-const navLinks=document.getElementById("navLinks");
-menuToggle.addEventListener("click",()=>{
-  const open=navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded",String(open));
-});
-navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
-  navLinks.classList.remove("open");
-  menuToggle.setAttribute("aria-expanded","false");
-}));
-document.getElementById("year").textContent=new Date().getFullYear();
+        <section class="hero" id="home">
 
-document.getElementById("contactForm").addEventListener("submit",event=>{
-  event.preventDefault();
-  const form=new FormData(event.currentTarget);
-  const selected=[...document.querySelectorAll('input[name="services"]:checked')].map(x=>x.value);
-  const body=[
-    `Name: ${form.get("name")}`,
-    `Email: ${form.get("email")}`,
-    `Services requested: ${selected.length?selected.join(", "):"Not specified"}`,
-    "",
-    form.get("message")
-  ].join("\n");
-  const mailto=`mailto:samrakhaksar14@gmail.com?subject=${encodeURIComponent(form.get("subject"))}&body=${encodeURIComponent(body)}`;
-  window.location.href=mailto;
-});
-</script>
+            <div class="hero-glow"></div>
+
+            <div class="name-wall" aria-hidden="true">
+
+                <div class="name-track">
+                    <span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span>
+                    <span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span>
+                </div>
+
+                <div class="name-track">
+                    <span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span>
+                    <span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span>
+                </div>
+
+                <div class="name-track">
+                    <span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span>
+                    <span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span>
+                </div>
+
+                <div class="name-track">
+                    <span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span>
+                    <span>SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp; SAMRA&nbsp;</span>
+                </div>
+
+            </div>
+
+            <div class="container hero-inner">
+
+                <div class="hero-copy">
+
+                    <div class="eyebrow">
+                        Strategic Studies · Policy Research
+                    </div>
+
+                    <h1>
+                        Samra
+                        <span>Khaksar</span>
+                    </h1>
+
+                    <p>
+                        Strategic Studies Researcher and Policy Writer working on nuclear deterrence,
+                        strategic stability, South Asian security, geopolitics, foreign and defence policy,
+                        and emerging security challenges.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a class="btn btn-light" href="#publications">
+                            View Publications ↗
+                        </a>
+
+                        <a class="btn btn-outline" href="Curriculum%20Vitae.pdf" target="_blank" rel="noopener">
+                            View CV ↗
+                        </a>
+
+                        <a class="btn btn-outline" href="#contact">
+                            Get in Touch
+                        </a>
+
+                    </div>
+                </div>
+
+                <div class="hero-photo-wrap">
+
+                    <div class="photo-frame"></div>
+
+                    <img
+                        class="hero-photo"
+                        src="samra.jpg"
+                        alt="Samra Khaksar"
+                        onerror="this.style.display='none';this.parentElement.classList.add('photo-missing')"
+                    >
+
+                </div>
+
+            </div>
+
+            <div class="hero-foot">
+                <strong>Welcome to my portfolio</strong>
+                Research, policy analysis and published writing.
+            </div>
+
+            <div class="hero-location">
+                ISLAMABAD · PAKISTAN
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+
+        <section class="light" id="about">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <div class="section-kicker">About</div>
+
+                        <h2>
+                            Research with strategic purpose.
+                        </h2>
+                    </div>
+
+                    <p>
+                        A research-driven profile focused on strategic studies, policy analysis,
+                        geopolitics and contemporary security.
+                    </p>
+
+                </div>
+
+                <div class="about-copy">
+                    Strategic Studies researcher with experience at <strong>ISSI and KIIR</strong>,
+                    specializing in South Asian security, narrative warfare and geopolitics.
+                    Published policy writer with contributions to national and international platforms.
+                    Demonstrated expertise in policy analysis, research writing and international advocacy
+                    through engagements such as UNHRC participation.
+                </div>
+
+                <div class="about-tags">
+                    <span>Strategic Studies</span>
+                    <span>South Asian Security</span>
+                    <span>Geopolitics</span>
+                    <span>Policy Writing</span>
+                    <span>Nuclear Deterrence</span>
+                    <span>Foreign &amp; Defence Policy</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICES SECTION -->
+
+        <section class="dark" id="services">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <div class="section-kicker">Services</div>
+
+                        <h2>
+                            Research, writing and communication.
+                        </h2>
+                    </div>
+
+                    <p>
+                        Professional services spanning research, writing, communication
+                        and administrative support.
+                    </p>
+
+                </div>
+
+                <div class="services-grid" id="servicesGrid"></div>
+
+            </div>
+
+        </section>
+
+        <!-- PUBLICATIONS SECTION -->
+
+        <section class="dark" id="publications">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <div class="section-kicker">Publications</div>
+
+                        <h2>
+                            Selected writing and policy analysis.
+                        </h2>
+                    </div>
+
+                    <p>
+                        Featured articles published across national and international platforms,
+                        with links to the original publications.
+                    </p>
+
+                </div>
+
+                <div class="pub-grid" id="featuredPublications"></div>
+
+                <div class="pub-grid" id="morePublications"></div>
+
+                <div class="pub-more-wrap">
+                    <button class="pub-more" id="pubToggle" type="button">
+                        View More Publications ↓
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+
+        <section class="light" id="testimonials">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <div class="section-kicker">Testimonials</div>
+
+                        <h2>
+                            What people say.
+                        </h2>
+                    </div>
+
+                    <p>
+                        Feedback from academic and professional collaborators.
+                    </p>
+
+                </div>
+
+                <div class="testimonials">
+
+                    <article class="testimonial">
+
+                        <div class="stars">★★★★★</div>
+
+                        <p>
+                            “I have had the pleasure of knowing Samra Khaksar and can confidently say
+                            she is a thoughtful and dedicated researcher. She has a strong understanding
+                            of geopolitics and South Asian security, which is reflected in her clear,
+                            well-structured writing and insightful analysis. Samra approaches her work
+                            with professionalism and sincerity, consistently delivering high-quality
+                            results. I would highly recommend her to any organisation seeking a capable
+                            and reliable professional.”
+                        </p>
+
+                        <strong>Muhammad Nouman</strong>
+
+                    </article>
+
+                    <article class="testimonial">
+
+                        <div class="stars">★★★★★</div>
+
+                        <p>
+                            “I have had the opportunity to work with Samra Khaksar and have consistently
+                            been impressed by her analytical depth and clarity of thought. As a Strategic
+                            Studies student and emerging policy researcher, she demonstrates a strong
+                            ability to critically engage with complex geopolitical issues, particularly
+                            relating to South Asia and the Kashmir dispute. Her writing reflects not only
+                            academic rigor but also a nuanced understanding of policy dynamics, making
+                            her work both insightful and relevant. Samra is highly dedicated, articulate,
+                            and proactive in academic and professional settings, and she brings a
+                            thoughtful perspective to every discussion she is part of. I am confident
+                            that she will continue to make meaningful contributions in the field of
+                            Social Sciences.”
+                        </p>
+
+                        <strong>Shehroz Hussain</strong>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact-section" id="contact">
+
+            <div class="container">
+
+                <h2 class="contact-title">
+                    <span>Get in Touch to Start a Collaboration</span>
+                    After Exploring My Work and Expertise
+                </h2>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-top">
+
+                        <div class="field">
+                            <label for="name">Name: <b>*</b></label>
+                            <input id="name" name="name" autocomplete="name" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email: <b>*</b></label>
+                            <input id="email" name="email" type="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="subject">Subject: <b>*</b></label>
+                            <input id="subject" name="subject" required>
+                        </div>
+
+                    </div>
+
+                    <div class="field message-field">
+                        <label for="message">Your Message: <b>*</b></label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <div class="service-select">
+
+                        <p>What do you need?</p>
+
+                        <div class="service-options" id="serviceOptions"></div>
+
+                    </div>
+
+                    <div class="form-bottom">
+
+                        <button class="send-btn" type="submit">
+                            Send Message →
+                        </button>
+
+                        <span class="form-note">
+                            * Your message will be prepared in your email application.
+                        </span>
+
+                    </div>
+
+                </form>
+
+                <div class="contact-footer">
+
+                    <a href="tel:+923408996152">
+                        ☎ &nbsp;+92 340 8996152
+                    </a>
+
+                    <a class="whatsapp" href="https://wa.me/923408996152" target="_blank" rel="noopener">
+                        ◉ &nbsp;WhatsApp
+                    </a>
+
+                    <a href="mailto:samrakhaksar14@gmail.com">
+                        ✉ &nbsp;samrakhaksar14@gmail.com
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container footer-inner">
+
+            <span>
+                © <span id="year"></span> Samra Khaksar. All rights reserved.
+            </span>
+
+            <span>
+                Strategic Studies Researcher · Policy Writer
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        /* PUBLICATIONS DATA */
+
+        const publications = [
+
+            {
+                "title": "Impact of Indian Hybrid Warfare on Human Security in Pakistan",
+                "outlet": "Shafaqna India · Jun 10, 2026",
+                "url": "https://india.shafaqna.com/EN/impact-of-indian-hybrid-warfare-on-human-security-in-pakistan/"
+            },
+
+            {
+                "title": "Impact of Indian Hybrid Warfare on Human Security in Pakistan",
+                "outlet": "Pakistan Today · Jun 9, 2026",
+                "url": "https://www.pakistantoday.com.pk/2026/06/09/impact-of-indian-hybrid-warfare-on-human-security-in-pakistan"
+            },
+
+            {
+                "title": "The Geography of Escalation",
+                "outlet": "Pakistan Today · May 26, 2026",
+                "url": "https://www.pakistantoday.com.pk/2026/05/26/the-geography-of-escalation"
+            },
+
+            {
+                "title": "From Escalation Ladders to Escalation Wormholes in Nuclear Deterrence",
+                "outlet": "Centre for Strategic and Contemporary Research · May 19, 2026",
+                "url": "https://cscr.pk/explore/themes/defense-security/from-escalation-ladders-to-escalation-wormholes-in-nuclear-deterrence/"
+            },
+
+            {
+                "title": "Operation Bunyan-un-Marsoos: Strategic Signalling and Pakistan's Calculated Response After Pahalgam",
+                "outlet": "Kashmir Media Service · May 3, 2026",
+                "url": "https://kmsnews.org/kms/2026/05/03/operation-bunyan-un-marsoos-strategic-signalling-and-pakistans-calculated-response-after-pahalgam.html"
+            },
+
+            {
+                "title": "Mediating the Unmediable: Pakistan's High-Stakes Diplomacy in the US-Iran Shadow War",
+                "outlet": "Medium · Apr 22, 2026",
+                "url": "https://medium.com/@samrakhaksar14/mediating-the-unmediable-pakistans-high-stakes-diplomacy-in-the-us-iran-shadow-war-0d0ad8af4f71"
+            },
+
+            {
+                "title": "Between Law and Reality: Why Women Remain Unsafe in Pakistan",
+                "outlet": "Daily The Destination · Apr 21, 2026",
+                "url": "https://dailythedestination.com/flipbook/20-04-2026-isb/"
+            },
+
+            {
+                "title": "Critical Minerals in Pakistan: Resource Potential, Strategic Significance, and Policy Challenges",
+                "outlet": "The National Frontier · Apr 3, 2026",
+                "url": "https://thenationalfrontier.com/featured/critical-minerals-in-pakistan-resource-potential-strategic-significance-and-policy-challenges/"
+            },
+
+            {
+                "title": "Pakistan's Iran Gamble: A Litmus Test",
+                "outlet": "The National Frontier · Mar 27, 2026",
+                "url": "https://thenationalfrontier.com/opinion/pakistans-iran-gamble-a-litmus-test/"
+            },
+
+            {
+                "title": "Pakistan's Iran Gamble: A Litmus Test",
+                "outlet": "The National Frontier · Mar 27, 2026",
+                "url": "https://thenationalfrontier.com/opinion/pakistans-iran-gamble-a-litmus-test/"
+            },
+
+            {
+                "title": "Chokepoint Wars: How the Strait of Hormuz Crisis Is Reshaping Global Energy Security",
+                "outlet": "Modern Diplomacy · Mar 21, 2026",
+                "url": "https://moderndiplomacy.eu/2026/03/21/chokepoint-wars-how-the-strait-of-hormuz-crisis-is-reshaping-global-energy-security/"
+            },
+
+            {
+                "title": "When Hormuz Falls Silent: A Global Oil Shock and Vulnerability",
+                "outlet": "The National Frontier · Mar 17, 2026",
+                "url": "https://thenationalfrontier.com/world/when-hormuz-falls-silent-a-global-oil-shock-and-vulnerability/"
+            },
+
+            {
+                "title": "The Geography of Escalation: Living in an Age of Permanent Crisis",
+                "outlet": "Islamabad Centre for Education and Peace · Mar 14, 2026",
+                "url": "https://icep.org.pk/read?Id=124"
+            },
+
+            {
+                "title": "What Pakistan's Entry into the Board of Peace Really Means?",
+                "outlet": "The National Frontier · Mar 10, 2026",
+                "url": "https://thenationalfrontier.com/national/what-pakistans-entry-into-the-board-of-peace-really-means/"
+            },
+
+            {
+                "title": "Operation Ghazab lil Haq: Righteous Fury or Strategic Escalation?",
+                "outlet": "The National Frontier · Mar 1, 2026",
+                "url": "https://thenationalfrontier.com/opinion/operation-ghazab-lil-haq-righteous-fury-or-strategic-escalation/"
+            },
+
+            {
+                "title": "Border Without Peace: Is Pakistan's Escalation in Afghanistan the Beginning of a Broader Strategic Crisis?",
+                "outlet": "The National Frontier · Feb 23, 2026",
+                "url": "https://thenationalfrontier.com/world/border-without-peace-is-pakistans-escalation-in-afghanistan-the-beginning-of-a-broader-strategic-crisis/"
+            },
+
+            {
+                "title": "Beyond the Blast: What the Quetta Attacks Reveal About Pakistan's Balochistan Policy",
+                "outlet": "Daily The Destination · Feb 1, 2026",
+                "url": "https://dailythedestination.com/beyond-the-blast-what-the-quetta-attacks-reveal-about-pakistans-balochistan-policy/"
+            },
+
+            {
+                "title": "Türkiye's Evolving Stance on the Jammu and Kashmir Dispute",
+                "outlet": "Institute of Strategic Studies Islamabad · Jan 30, 2026",
+                "url": "https://issi.org.pk/issue-brief-on-turkiyes-evolving-stance-on-the-jammu-and-kashmir-dispute-from-early-support-to-erdogans-diplomacy/"
+            },
+
+            {
+                "title": "Karachi on Fire: How Gul Plaza Exposed a City Without a State",
+                "outlet": "The National Frontier · Jan 20, 2026",
+                "url": "https://thenationalfrontier.com/national/karachi-on-fire-how-gul-plaza-exposed-a-city-without-a-state/"
+            },
+
+            {
+                "title": "India's Longing for a Limited War with Pakistan",
+                "outlet": "Pakistan Today · Jan 13, 2026",
+                "url": "https://www.pakistantoday.com.pk/2026/01/13/indias-longing-for-a-limited-war-with-pakistan"
+            },
+
+            {
+                "title": "Sovereignty on Trial: The Maduro Case and the Resurgence of Great-Power Politics",
+                "outlet": "The National Frontier · Jan 8, 2026",
+                "url": "https://thenationalfrontier.com/world/sovereignty-on-trial-the-maduro-case-and-the-resurgence-of-great-power-politics/#google_vignette"
+            },
+
+            {
+                "title": "Weaponization of “Development”!",
+                "outlet": "Stratheia · Dec 30, 2025",
+                "url": "https://stratheia.com/weaponization-of-development/"
+            },
+
+            {
+                "title": "China's Policy towards Jammu and Kashmir",
+                "outlet": "Institute of Strategic Studies Islamabad · Dec 29, 2025",
+                "url": "https://issi.org.pk/issue-brief-on-chinas-policy-towards-jammu-and-kashmir-dispute/"
+            },
+
+            {
+                "title": "Why the Kashmir Issue Refuses to Die: A Strategic, Not Emotional, Reality",
+                "outlet": "Asia Free Press · Dec 22, 2025",
+                "url": "https://www.asiafreepress.com/review/analysis/why-the-kashmir-issue-refuses-to-die-a-strategic-not-emotional-reality/"
+            },
+
+            {
+                "title": "India's Recent Propaganda and Narrative Warfare in Kashmir: A Case Study of Pahalgam Incident",
+                "outlet": "KIIR Journal · Dec 10, 2025",
+                "url": "https://www.kiir.org.pk/Research-Paper/indias-recent-propaganda-and-narrative-warfare-in-the-kashmir-dispute-a-case-study-of-the-pahalgam-incident-6453"
+            },
+
+            {
+                "title": "The Right to Exist: Jammu & Kashmir on Human Rights Day",
+                "outlet": "Daily Country News · Dec 4, 2025",
+                "url": "https://dailycountrynews.com/the-right-to-exist-jammu-kashmir-on-human-rights-day/"
+            },
+
+            {
+                "title": "Jammu 1947: The Forgotten Genocide that Redrew Kashmir's Soul",
+                "outlet": "Daily Country News, Daily The Spokesman, Parliament Times & Daily Hamdard News · Nov 2, 2025",
+                "url": "https://kmsnews.org/kms/2025/10/20/october-27-the-day-kashmir-lost-its-freedom.html"
+            },
+
+            {
+                "title": "October 27: The Day Kashmir Lost Its Freedom",
+                "outlet": "Kashmir Media Service · Oct 20, 2025",
+                "url": "https://kmsnews.org/kms/2025/10/20/october-27-the-day-kashmir-lost-its-freedom.html"
+            },
+
+            {
+                "title": "Kashmir: Where Heroes Are Mourned, Not Honored",
+                "outlet": "Kashmir Institute of International Relations · Sep 9, 2025",
+                "url": "https://www.kiir.org.pk/blogs/kashmir-where-heroes-are-mourned-not-honored-1504"
+            },
+
+            {
+                "title": "The Spirit of September: Defending Borders, Upholding Freedom",
+                "outlet": "Kashmir Media Service · Sep 6, 2025",
+                "url": "https://kmsnews.org/kms/2025/09/06/the-spirit-of-september-defending-borders-upholding-freedom.html"
+            },
+
+            {
+                "title": "From Mountains to Ruins: The Climate Reckoning in Pakhtunkhwa",
+                "outlet": "Daily Parliament Times · Aug 22, 2025",
+                "url": "https://www.dailyparliamenttimes.com/2025/08/22/from-mountains-to-ruins-the-climate-reckoning-in-pakhtunkhwa-we-are-on-a-highway-to-climate-hell-with-our-foot-still-on-the-accelerator-antonio-guterrescop27/"
+            },
+
+            {
+                "title": "Warfare Without Borders: The Unfolding Security Crisis of 2025",
+                "outlet": "Global Strategem Insight · Aug 8, 2025",
+                "url": "https://thegsinsight.com/warfare-without-borders-the-unfolding-security-crisis-of-2025/"
+            },
+
+            {
+                "title": "Buried in Silence: The Forgotten Women of Balochistan",
+                "outlet": "Daily Parliament Times · Jul 31, 2025",
+                "url": "https://www.dailyparliamenttimes.com/2025/07/31/buried-in-silence-the-forgotten-women-of-balochistan/"
+            },
+
+            {
+                "title": "Bleeding India with a Thousand Cuts: Pakistan's Asymmetric Warfare Doctrine",
+                "outlet": "World News Pakistan · May 29, 2025",
+                "url": "https://wnp.com.pk/bleeding-india-with-a-thousand-cuts-pakistans-asymmetric-warfare-doctrine/"
+            }
+
+        ];
+
+
+        /* SERVICES DATA */
+
+        const services = [
+            "Leadership Development",
+            "Public Speaking",
+            "Writing",
+            "Interview Preparation",
+            "Data Entry",
+            "Typing",
+            "Transcription",
+            "Blogging",
+            "Translation",
+            "Content Strategy"
+        ];
+
+
+        /* PUBLICATION CARD FUNCTION */
+
+        function publicationCard(item, index) {
+
+            const safeTitle = item.title
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;");
+
+            const safeOutlet = item.outlet
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;");
+
+            const link = item.url
+                ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer" aria-label="Read ${safeTitle}">↗</a>`
+                : "";
+
+            return `
+                <article class="pub-card">
+
+                    <div class="pub-number">
+                        ${String(index + 1).padStart(2, "0")}
+                    </div>
+
+                    <div>
+                        <h3>${safeTitle}</h3>
+                        <p>${safeOutlet}</p>
+                    </div>
+
+                    ${link}
+
+                </article>
+            `;
+        }
+
+
+        /* DISPLAY PUBLICATIONS */
+
+        document.getElementById("featuredPublications").innerHTML =
+            publications.slice(0, 6).map(publicationCard).join("");
+
+        document.getElementById("morePublications").innerHTML =
+            publications.slice(6).map((p, i) => publicationCard(p, i + 6)).join("");
+
+
+        /* VIEW MORE PUBLICATIONS BUTTON */
+
+        const pubToggle = document.getElementById("pubToggle");
+
+        pubToggle.addEventListener("click", () => {
+
+            const more = document.getElementById("morePublications");
+
+            const opened = more.classList.toggle("open");
+
+            pubToggle.textContent = opened
+                ? "Show Featured Publications ↑"
+                : "View More Publications ↓";
+
+            if (opened) {
+                more.scrollIntoView({
+                    behavior: "smooth",
+                    block: "nearest"
+                });
+            }
+
+        });
+
+
+        /* DISPLAY SERVICES */
+
+        document.getElementById("servicesGrid").innerHTML =
+            services.map(s => `
+                <div class="service-card">
+                    <span>${s}</span>
+                    <i>↗</i>
+                </div>
+            `).join("");
+
+
+        /* CONTACT SERVICE OPTIONS */
+
+        document.getElementById("serviceOptions").innerHTML =
+            services.map((s, i) => `
+                <span class="service-chip">
+
+                    <input
+                        type="checkbox"
+                        id="service-${i}"
+                        name="services"
+                        value="${s}"
+                    >
+
+                    <label for="service-${i}">
+                        ${s}
+                    </label>
+
+                </span>
+            `).join("");
+
+
+        /* MOBILE NAVIGATION */
+
+        const menuToggle = document.getElementById("menuToggle");
+
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", () => {
+
+            const open = navLinks.classList.toggle("open");
+
+            menuToggle.setAttribute("aria-expanded", String(open));
+
+        });
+
+        navLinks.querySelectorAll("a").forEach(a =>
+            a.addEventListener("click", () => {
+
+                navLinks.classList.remove("open");
+
+                menuToggle.setAttribute("aria-expanded", "false");
+
+            })
+        );
+
+
+        /* AUTOMATIC COPYRIGHT YEAR */
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+        /* CONTACT FORM */
+
+        document.getElementById("contactForm").addEventListener("submit", event => {
+
+            event.preventDefault();
+
+            const form = new FormData(event.currentTarget);
+
+            const selected = [
+                ...document.querySelectorAll('input[name="services"]:checked')
+            ].map(x => x.value);
+
+            const body = [
+
+                `Name: ${form.get("name")}`,
+
+                `Email: ${form.get("email")}`,
+
+                `Services requested: ${
+                    selected.length
+                        ? selected.join(", ")
+                        : "Not specified"
+                }`,
+
+                "",
+
+                form.get("message")
+
+            ].join("\n");
+
+            const mailto =
+                `mailto:samrakhaksar14@gmail.com?subject=${encodeURIComponent(form.get("subject"))}&body=${encodeURIComponent(body)}`;
+
+            window.location.href = mailto;
+
+        });
+
+    </script>
+
 </body>
 </html>
