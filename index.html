@@ -75,12 +75,12 @@
         }
 
         .navbar {
-            min-height: 58px;
+            min-height: 64px;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 16px;
-            padding: 7px 10px 7px 20px;
+            padding: 7px 10px 7px 17px;
             border: 1px solid rgba(255, 255, 255, .35);
             border-radius: 40px;
             background: rgba(65, 24, 26, .78);
@@ -89,14 +89,69 @@
             pointer-events: auto;
         }
 
+        /* BURGUNDY SK FILE LOGO */
+
         .logo {
-            font-weight: 900;
-            letter-spacing: -.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
             white-space: nowrap;
+            flex-shrink: 0;
         }
 
-        .logo span {
-            color: #e2aaa6;
+        .logo-file {
+            position: relative;
+            width: 39px;
+            height: 43px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--cream);
+            color: var(--wine);
+            border: 2px solid var(--rose);
+            border-radius: 5px 11px 5px 5px;
+            box-shadow: 0 4px 15px #0003;
+            clip-path: polygon(
+                0 0,
+                70% 0,
+                100% 28%,
+                100% 100%,
+                0 100%
+            );
+        }
+
+        .logo-file::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 11px;
+            height: 11px;
+            background: var(--rose);
+            clip-path: polygon(0 0, 100% 100%, 0 100%);
+        }
+
+        .logo-file span {
+            position: relative;
+            z-index: 1;
+            font: 900 14px "Manrope", sans-serif;
+            letter-spacing: -1px;
+            margin-top: 5px;
+        }
+
+        .logo-name {
+            font: 800 13px "Manrope", sans-serif;
+            letter-spacing: .5px;
+            color: white;
+        }
+
+        .logo-name span {
+            display: block;
+            color: var(--rose);
+            font-size: 9px;
+            font-weight: 600;
+            letter-spacing: 1.6px;
+            margin-top: -2px;
         }
 
         .nav-links {
@@ -797,10 +852,11 @@
         /* TABLET RESPONSIVENESS */
 
         @media (max-width: 900px) {
+
             .nav-links {
                 display: none;
                 position: absolute;
-                top: 68px;
+                top: 74px;
                 left: 22px;
                 right: 22px;
                 padding: 12px;
@@ -857,12 +913,22 @@
         /* MOBILE RESPONSIVENESS */
 
         @media (max-width: 650px) {
+
             .container {
                 width: min(calc(100% - 30px), var(--max));
             }
 
             .navbar {
-                padding-left: 15px;
+                padding-left: 12px;
+            }
+
+            .logo-file {
+                width: 35px;
+                height: 39px;
+            }
+
+            .logo-name {
+                font-size: 12px;
             }
 
             .cv-link {
@@ -952,6 +1018,7 @@
         /* REDUCED MOTION ACCESSIBILITY */
 
         @media (prefers-reduced-motion: reduce) {
+
             html {
                 scroll-behavior: auto;
             }
@@ -963,6 +1030,7 @@
                 transition-duration: .01ms !important;
             }
         }
+
     </style>
 </head>
 
@@ -972,22 +1040,37 @@
 
     <header>
         <div class="container">
+
             <nav class="navbar" aria-label="Main navigation">
 
-                <a class="logo" href="#home">
-                    SAMRA<span>.</span>
+                <!-- SK FILE LOGO -->
+
+                <a class="logo" href="#home" aria-label="Samra Khaksar Home">
+
+                    <div class="logo-file">
+                        <span>SK</span>
+                    </div>
+
+                    <div class="logo-name">
+                        SAMRA KHAKSAR
+                        <span>STRATEGIC STUDIES</span>
+                    </div>
+
                 </a>
 
                 <div class="nav-links" id="navLinks">
+
                     <a href="#home">Home</a>
                     <a href="#about">About</a>
                     <a href="#services">Services</a>
                     <a href="#publications">Publications</a>
                     <a href="#testimonials">Testimonials</a>
                     <a href="#contact">Contact</a>
+
                 </div>
 
                 <div class="nav-actions">
+
                     <a class="cv-link" href="Curriculum%20Vitae.pdf" target="_blank" rel="noopener">
                         View CV ↗
                     </a>
@@ -996,12 +1079,19 @@
                         Let's Talk ↗
                     </a>
 
-                    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <button
+                        class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="Toggle navigation"
+                        aria-expanded="false"
+                    >
                         ☰
                     </button>
+
                 </div>
 
             </nav>
+
         </div>
     </header>
 
@@ -1071,6 +1161,7 @@
                         </a>
 
                     </div>
+
                 </div>
 
                 <div class="hero-photo-wrap">
@@ -1108,11 +1199,13 @@
                 <div class="section-heading">
 
                     <div>
+
                         <div class="section-kicker">About</div>
 
                         <h2>
                             Research with strategic purpose.
                         </h2>
+
                     </div>
 
                     <p>
@@ -1152,11 +1245,13 @@
                 <div class="section-heading">
 
                     <div>
+
                         <div class="section-kicker">Services</div>
 
                         <h2>
                             Research, writing and communication.
                         </h2>
+
                     </div>
 
                     <p>
@@ -1181,11 +1276,13 @@
                 <div class="section-heading">
 
                     <div>
+
                         <div class="section-kicker">Publications</div>
 
                         <h2>
                             Selected writing and policy analysis.
                         </h2>
+
                     </div>
 
                     <p>
@@ -1200,9 +1297,11 @@
                 <div class="pub-grid" id="morePublications"></div>
 
                 <div class="pub-more-wrap">
+
                     <button class="pub-more" id="pubToggle" type="button">
                         View More Publications ↓
                     </button>
+
                 </div>
 
             </div>
@@ -1218,11 +1317,13 @@
                 <div class="section-heading">
 
                     <div>
+
                         <div class="section-kicker">Testimonials</div>
 
                         <h2>
                             What people say.
                         </h2>
+
                     </div>
 
                     <p>
@@ -1668,10 +1769,12 @@
                 : "View More Publications ↓";
 
             if (opened) {
+
                 more.scrollIntoView({
                     behavior: "smooth",
                     block: "nearest"
                 });
+
             }
 
         });
@@ -1724,6 +1827,7 @@
         });
 
         navLinks.querySelectorAll("a").forEach(a =>
+
             a.addEventListener("click", () => {
 
                 navLinks.classList.remove("open");
@@ -1731,6 +1835,7 @@
                 menuToggle.setAttribute("aria-expanded", "false");
 
             })
+
         );
 
 
